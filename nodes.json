@@ -30286,10 +30286,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "06CC6423AA236B72",
-    "value": 1,
+    "value": 2,
     "label": "PopWalk 天晉滙",
     "shape": "hexagon",
-    "title": "PB2",
+    "title": "PB2,PN3",
     "x": 26143.000000000426,
     "y": -30300.000000000084
   },
@@ -38542,6 +38542,17 @@
     "title": "1,113,12A,1A,42,6D,6E,6P,7B",
     "x": 18558.000000000164,
     "y": -32738.000000000156
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "1E5B31D284632D4B",
+    "value": 2,
+    "label": "維多利亞公園",
+    "shape": "hexagon",
+    "title": "PN1,PN3",
+    "x": 18685.99999999958,
+    "y": -28044.999999999833
   },
   {
     "borderWidth": 0,
@@ -92733,10 +92744,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "232DC1B2BE92C86F",
-    "value": 1,
+    "value": 3,
     "label": "灣仔海濱",
     "shape": "hexagon",
-    "title": "PB3",
+    "title": "PB3,PN1,PN3",
     "x": 17929.999999999778,
     "y": -28286.999999999905
   },
@@ -92959,6 +92970,17 @@
     "title": "292P,92,96R",
     "x": 25245.999999999924,
     "y": -35976.00000000014
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "23EC94A5FAA1E5A3",
+    "value": 2,
+    "label": "中環海濱",
+    "shape": "hexagon",
+    "title": "PN1,PN3",
+    "x": 16116.999999999847,
+    "y": -28603.000000000022
   },
   {
     "borderWidth": 0,
@@ -114028,6 +114050,17 @@
   {
     "borderWidth": 0,
     "borderWidthSelected": 1,
+    "id": "637D60221581EE14",
+    "value": 1,
+    "label": "大圍站(村南道)",
+    "shape": "hexagon",
+    "title": "PN4",
+    "x": 17945.000000000276,
+    "y": -37412.00000000013
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
     "id": "6386333EDAC64C96",
     "value": 10,
     "label": "楊屋村",
@@ -114728,6 +114761,17 @@
     "title": "5D",
     "x": 20053.000000000055,
     "y": -32528.999999999898
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "658F28C339443C17",
+    "value": 1,
+    "label": "奧運(海泓道)",
+    "shape": "hexagon",
+    "title": "PN1",
+    "x": 16432.000000000357,
+    "y": -31436.000000000065
   },
   {
     "borderWidth": 0,
@@ -117109,10 +117153,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "6DED9BB3FAD04626",
-    "value": 1,
+    "value": 3,
     "label": "軒尼詩道",
     "shape": "hexagon",
-    "title": "945",
+    "title": "945,PN1,PN3",
     "x": 17239.99999999961,
     "y": -27738.000000000084
   },
@@ -119524,6 +119568,17 @@
     "title": "235,32M",
     "x": 12879.999999999825,
     "y": -37168.00000000013
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "75FFC628A4FF6594",
+    "value": 1,
+    "label": "旺角MOKO",
+    "shape": "hexagon",
+    "title": "PN2",
+    "x": 17256.999999999323,
+    "y": -32460.999999999985
   },
   {
     "borderWidth": 0,
@@ -122461,6 +122516,17 @@
     "title": "51",
     "x": 10554.999999999382,
     "y": -43028.99999999994
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "8125708E7EC47977",
+    "value": 2,
+    "label": "半島酒店",
+    "shape": "hexagon",
+    "title": "PN2,PN4",
+    "x": 17123.999999999738,
+    "y": -29498.999999999854
   },
   {
     "borderWidth": 0,
@@ -126778,10 +126844,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "90C2A33012A6F44E",
-    "value": 1,
+    "value": 2,
     "label": "香港維港凱悅尚萃酒店",
     "shape": "hexagon",
-    "title": "PB3",
+    "title": "PB3,PN3",
     "x": 20047.999999999887,
     "y": -29241.00000000003
   },
@@ -128313,6 +128379,17 @@
     "title": "85,85A",
     "x": 18688.000000000215,
     "y": -32838.99999999988
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "95A40BF00DBAB2B8",
+    "value": 2,
+    "label": "星光大道",
+    "shape": "hexagon",
+    "title": "PN2,PN4",
+    "x": 17718.999999999596,
+    "y": -29651.00000000014
   },
   {
     "borderWidth": 0,
@@ -131332,10 +131409,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "A02CB1283981A937",
-    "value": 1,
+    "value": 2,
     "label": "港鐵荃灣西站",
     "shape": "hexagon",
-    "title": "331S",
+    "title": "331S,PN1",
     "x": 11202.000000000113,
     "y": -36843.99999999996
   },
@@ -133252,6 +133329,17 @@
     "title": "289R,94,96R",
     "x": 32854.000000000386,
     "y": -42845.00000000015
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
+    "id": "A65DB62CC52715BE",
+    "value": 1,
+    "label": "紅磡站",
+    "shape": "hexagon",
+    "title": "PN2",
+    "x": 18255.000000000622,
+    "y": -30208.00000000001
   },
   {
     "borderWidth": 0,
@@ -135831,10 +135919,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "AE77FAE78AB50667",
-    "value": 1,
+    "value": 2,
     "label": "馬鞍山廣埸(鞍駿街)",
     "shape": "hexagon",
-    "title": "PB1",
+    "title": "PB1,PN4",
     "x": 23126.0000000006,
     "y": -42585.00000000005
   },
@@ -149470,6 +149558,17 @@
   {
     "borderWidth": 0,
     "borderWidthSelected": 1,
+    "id": "DE8AB4B54CD3D4F2",
+    "value": 1,
+    "label": "康城站",
+    "shape": "hexagon",
+    "title": "PN3",
+    "x": 26933.99999999997,
+    "y": -29680.000000000106
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
     "id": "DE925628D8747F6D",
     "value": 4,
     "label": "寶珮苑",
@@ -154586,10 +154685,10 @@
     "borderWidth": 0,
     "borderWidthSelected": 1,
     "id": "F050648C108571ED",
-    "value": 4,
+    "value": 6,
     "label": "香港故宮文化博物館",
     "shape": "hexagon",
-    "title": "PB2,PB3,PB4,PB5",
+    "title": "PB2,PB3,PB4,PB5,PN2,PN4",
     "x": 15601.999999999805,
     "y": -30152.999999999964
   },
