@@ -123081,6 +123081,17 @@
   {
     "borderWidth": 0,
     "borderWidthSelected": 1,
+    "id": "82D2349255791B90",
+    "value": 7,
+    "label": "彩雲邨白虹樓 聖言中學",
+    "shape": "hexagon",
+    "title": "14D,19,213A,26M,291P,91P,96R",
+    "x": 21550.999999999476,
+    "y": -33233.999999999854
+  },
+  {
+    "borderWidth": 0,
+    "borderWidthSelected": 1,
     "id": "82ECAD2CBD691FCF",
     "value": 1,
     "label": "香港浸會園",
