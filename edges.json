@@ -120911,7 +120911,7 @@
     },
     "from": "195C77D59929A348",
     "to": "A17734ECA4DFAC93",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "424",
     "color": "red"
@@ -294531,8 +294531,8 @@
     },
     "from": "3ECEF3B735084236",
     "to": "D127A33746CCDB16",
-    "value": 3,
-    "title": "279A,279X,68E",
+    "value": 6,
+    "title": "268X,269X,279A,279X,68E",
     "label": "84",
     "color": "red"
   },
@@ -294571,8 +294571,8 @@
     },
     "from": "3ECEF3B735084236",
     "to": "447C1D79A10C83E2",
-    "value": 13,
-    "title": "265B,268B,268X,269B,269X,68X,69X",
+    "value": 10,
+    "title": "265B,268B,269B,68X,69X",
     "label": "86",
     "color": "red"
   },
@@ -301054,26 +301054,6 @@
     "value": 2,
     "title": "69X",
     "label": "12056",
-    "color": "red"
-  },
-  {
-    "arrows": {
-      "to": {
-        "enabled": true,
-        "scaleFactor": 0.5
-      }
-    },
-    "scaling": {
-      "label": {
-        "min": 8,
-        "max": 8
-      }
-    },
-    "from": "447C1D79A10C83E2",
-    "to": "6C1C752975B8A257",
-    "value": 3,
-    "title": "268X,269X",
-    "label": "15081",
     "color": "red"
   },
   {
@@ -315765,7 +315745,7 @@
     },
     "from": "53009E652261F274",
     "to": "C5C4CC54C2C0A086",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "293",
     "color": "red"
@@ -366385,7 +366365,7 @@
     },
     "from": "86994D888EA44362",
     "to": "53009E652261F274",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "511",
     "color": "red"
@@ -370565,7 +370545,7 @@
     },
     "from": "8B1F380BC39C296A",
     "to": "86994D888EA44362",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "420",
     "color": "red"
@@ -375465,7 +375445,7 @@
     },
     "from": "90EB316DB1182D86",
     "to": "C9A6689E84F83D1A",
-    "value": 4,
+    "value": 3,
     "title": "B11,NB73",
     "label": "2642",
     "color": "red"
@@ -381325,7 +381305,7 @@
     },
     "from": "95BF1D17F9384903",
     "to": "8B1F380BC39C296A",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "475",
     "color": "red"
@@ -393505,7 +393485,7 @@
     },
     "from": "A17734ECA4DFAC93",
     "to": "E01BA1321937DA5A",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "483",
     "color": "red"
@@ -428435,7 +428415,7 @@
     },
     "from": "C5C4CC54C2C0A086",
     "to": "195C77D59929A348",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "246",
     "color": "red"
@@ -439160,6 +439140,26 @@
         "max": 8
       }
     },
+    "from": "D127A33746CCDB16",
+    "to": "6C1C752975B8A257",
+    "value": 3,
+    "title": "268X,269X",
+    "label": "15085",
+    "color": "red"
+  },
+  {
+    "arrows": {
+      "to": {
+        "enabled": true,
+        "scaleFactor": 0.5
+      }
+    },
+    "scaling": {
+      "label": {
+        "min": 8,
+        "max": 8
+      }
+    },
     "from": "D12FB3A70DDAED02",
     "to": "0016BA6EDE99B8E3",
     "value": 1,
@@ -446022,7 +446022,7 @@
     },
     "from": "D834EE67780F47CD",
     "to": "95BF1D17F9384903",
-    "value": 2,
+    "value": 1,
     "title": "B11",
     "label": "239",
     "color": "red"
@@ -453320,26 +453320,6 @@
     "value": 2,
     "title": "A42,NA41",
     "label": "328",
-    "color": "red"
-  },
-  {
-    "arrows": {
-      "to": {
-        "enabled": true,
-        "scaleFactor": 0.5
-      }
-    },
-    "scaling": {
-      "label": {
-        "min": 8,
-        "max": 8
-      }
-    },
-    "from": "E01BA1321937DA5A",
-    "to": "90EB316DB1182D86",
-    "value": 1,
-    "title": "B11",
-    "label": "9542",
     "color": "red"
   },
   {
