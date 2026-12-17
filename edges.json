@@ -147332,28 +147332,9 @@
       }
     },
     "from": "20001319",
-    "to": "20001406",
-    "value": 1,
-    "title": "44B1",
-    "label": "16459"
-  },
-  {
-    "arrows": {
-      "to": {
-        "enabled": true,
-        "scaleFactor": 0.5
-      }
-    },
-    "scaling": {
-      "label": {
-        "min": 8,
-        "max": 8
-      }
-    },
-    "from": "20001319",
     "to": "20010676",
-    "value": 1,
-    "title": "44",
+    "value": 2,
+    "title": "44,44B1",
     "label": "1112"
   },
   {
@@ -149346,10 +149327,10 @@
       }
     },
     "from": "20001406",
-    "to": "20001314",
+    "to": "20010674",
     "value": 1,
     "title": "44B1",
-    "label": "16561"
+    "label": "15505"
   },
   {
     "arrows": {
@@ -191565,9 +191546,28 @@
     },
     "from": "20010674",
     "to": "20001314",
-    "value": 1,
-    "title": "44",
+    "value": 2,
+    "title": "44,44B1",
     "label": "1246"
+  },
+  {
+    "arrows": {
+      "to": {
+        "enabled": true,
+        "scaleFactor": 0.5
+      }
+    },
+    "scaling": {
+      "label": {
+        "min": 8,
+        "max": 8
+      }
+    },
+    "from": "20010676",
+    "to": "20001406",
+    "value": 1,
+    "title": "44B1",
+    "label": "15506"
   },
   {
     "arrows": {
