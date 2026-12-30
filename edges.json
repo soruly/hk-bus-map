@@ -8032,26 +8032,6 @@
         "max": 8
       }
     },
-    "from": "00115688D89603F9",
-    "to": "6E85D42922E5A10C",
-    "value": 3,
-    "title": "A36,NA36",
-    "label": "192",
-    "color": "red"
-  },
-  {
-    "arrows": {
-      "to": {
-        "enabled": true,
-        "scaleFactor": 0.5
-      }
-    },
-    "scaling": {
-      "label": {
-        "min": 8,
-        "max": 8
-      }
-    },
     "from": "001157",
     "to": "002562",
     "value": 1,
@@ -24393,9 +24373,29 @@
       }
     },
     "from": "001544",
+    "to": "001546",
+    "value": 1,
+    "title": "N20",
+    "label": "362",
+    "color": "#d9d100"
+  },
+  {
+    "arrows": {
+      "to": {
+        "enabled": true,
+        "scaleFactor": 0.5
+      }
+    },
+    "scaling": {
+      "label": {
+        "min": 8,
+        "max": 8
+      }
+    },
+    "from": "001544",
     "to": "003334",
-    "value": 3,
-    "title": "A21,N20,NA20",
+    "value": 2,
+    "title": "A21,NA20",
     "label": "440",
     "color": "#d9d100"
   },
@@ -24474,8 +24474,8 @@
     },
     "from": "001546",
     "to": "001817",
-    "value": 5,
-    "title": "20A,N796",
+    "value": 6,
+    "title": "20A,N20,N796",
     "label": "300",
     "color": "#d9d100"
   },
@@ -79053,26 +79053,6 @@
       }
     },
     "from": "003334",
-    "to": "001817",
-    "value": 1,
-    "title": "N20",
-    "label": "222",
-    "color": "#d9d100"
-  },
-  {
-    "arrows": {
-      "to": {
-        "enabled": true,
-        "scaleFactor": 0.5
-      }
-    },
-    "scaling": {
-      "label": {
-        "min": 8,
-        "max": 8
-      }
-    },
-    "from": "003334",
     "to": "001547",
     "value": 4,
     "title": "A21,N21,N21A,NA20",
@@ -106814,8 +106794,8 @@
     },
     "from": "0D98A0E934584FD0",
     "to": "6E85D42922E5A10C",
-    "value": 3,
-    "title": "276,276C,B9A",
+    "value": 6,
+    "title": "276,276C,A36,B9A,NA36",
     "label": "192",
     "color": "red"
   },
@@ -408017,7 +407997,7 @@
       }
     },
     "from": "ADD19B88AA8E99DC",
-    "to": "00115688D89603F9",
+    "to": "0D98A0E934584FD0",
     "value": 3,
     "title": "A36,NA36",
     "label": "331",
